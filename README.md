@@ -14,8 +14,8 @@ En agent til Claude Code, der bygger et visuelt CRO-udkast af en landingsside: s
 Kræver [Claude Code](https://claude.com/claude-code) og Python 3.
 
 ```
-git clone <repo-url> cro-udkast-agent
-cd cro-udkast-agent
+git clone https://github.com/rmmarketingmcc/cro-udkast.git
+cd cro-udkast
 pip install -r requirements.txt
 playwright install chromium
 claude
